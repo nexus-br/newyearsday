@@ -4,4 +4,4 @@
 * using a simple frases
 * portifolio app to apply random
   metodologies and arraylist a spa pp
-## by rogeriio@2026 rights reserved.
+## by rogerio@2026 rights reserved.
